@@ -18,3 +18,5 @@ No API key is stored in this repo.
 ## Edge handling (updated)
 
 make_transparent.py now fades the drawing out smoothly near the picture edge (smoothstep over 100 px) instead of cutting hard margins, so shadows and straps are never clipped. It also drops small stray marks such as signatures. Choose seeds where the object and its shadow sit well inside the frame.
+
+Chapter 7: a round pocket compass (seed 101 of the "c7b" prompt).
