@@ -20,3 +20,7 @@ No API key is stored in this repo.
 make_transparent.py now fades the drawing out smoothly near the picture edge (smoothstep over 100 px) instead of cutting hard margins, so shadows and straps are never clipped. It also drops small stray marks such as signatures. Choose seeds where the object and its shadow sit well inside the frame.
 
 Chapter 7: a round pocket compass (seed 101 of the "c7b" prompt).
+
+## Front cover
+
+`cover/the-held-note-cover-2400x3600.png` (and `.jpg`) is the front cover of The Held Note, Book One of The Undersong, rendered at 2400 x 3600 px (400 dpi at 6 x 9 in) from the Design canvas as of 8 Dec 2026. `cover/cover.html` is the same layout (800 x 1200 CSS px) and `cover/cover-art-800x1200.jpg` is the painted art under the type. Re-render by opening `cover.html` in Chrome at device scale 3 and taking an 800 x 1200 screenshot. Fonts: Marcellus and Cinzel (SIL Open Font License). The painted art is 800 x 1200, so at full size the picture is softer than the type.
