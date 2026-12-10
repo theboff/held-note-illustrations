@@ -1,4 +1,4 @@
-# Held Note illustrations
+# Beneath the Hush illustrations (repo name unchanged; the book was called The Held Note until 10 Dec 2026)
 
 One transparent pencil-style illustration per chapter, shown centred above the chapter title.
 Files: `images/prologue.png`, `images/chapter-N.png` (raw links are inserted into the Google Docs).
@@ -23,4 +23,4 @@ Chapter 7: a round pocket compass (seed 101 of the "c7b" prompt).
 
 ## Front cover
 
-`cover/the-held-note-cover-2400x3600.png` (and `.jpg`) is the front cover of The Held Note, Book One of The Undersong, rendered at 2400 x 3600 px (400 dpi at 6 x 9 in) from the Design canvas as of 8 Dec 2026. `cover/cover.html` is the same layout (800 x 1200 CSS px) and `cover/cover-art-800x1200.jpg` is the painted art under the type. Re-render by opening `cover.html` in Chrome at device scale 3 and taking an 800 x 1200 screenshot. Fonts: Marcellus and Cinzel (SIL Open Font License). The painted art is 800 x 1200, so at full size the picture is softer than the type.
+`cover/beneath-the-hush-cover-2400x3600.png` (and `.jpg`) is the front cover of Beneath the Hush, Book One of The Undersong, rendered at 2400 x 3600 px (400 dpi at 6 x 9 in) from the Design canvas as of 10 Dec 2026. `cover/cover.html` is the same layout (800 x 1200 CSS px) and `cover/cover-art-800x1200.jpg` is the painted art under the type. Re-render by opening `cover.html` in Chrome at device scale 3 and taking an 800 x 1200 screenshot. Fonts: Marcellus and Cinzel (SIL Open Font License). The painted art is 800 x 1200, so at full size the picture is softer than the type.
